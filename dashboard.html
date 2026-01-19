@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Financeiro do Casal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header>
+  <h1>💰 Financeiro do Casal</h1>
+  <p>Gabriel & Ana Paula</p>
+</header>
+
+<section class="saldos">
+  <div class="saldo-box">
+    <h3>Saldo do Casal</h3>
+    <span id="saldo-casal">R$ 0,00</span>
+  </div>
+
+  <div class="saldo-box">
+    <h3>Gabriel</h3>
+    <span id="saldo-gabriel">R$ 0,00</span>
+  </div>
+
+  <div class="saldo-box">
+    <h3>Ana Paula</h3>
+    <span id="saldo-ana">R$ 0,00</span>
+  </div>
+</section>
+
+<section class="card">
+  <h2>➕ Nova Transação</h2>
+
+  <form onsubmit="
+    event.preventDefault();
+    adicionarTransacao(tipo.value, valor.value, descricao.value, usuario.value);
+    this.reset();
+  ">
+    <select name="tipo" required>
+      <option value="">Tipo</option>
+      <option value="entrada">Entrada</option>
+      <option value="saida">Saída</option>
+    </select>
+
+    <input type="number" name="valor" step="0.01" placeholder="Valor (R$)" required />
+    <input type="text" name="descricao" placeholder="Descrição" required />
+
+    <select name="usuario" required>
+      <option value="">Usuário</option>
+      <option value="gabriel">Gabriel</option>
+      <option value="ana">Ana Paula</option>
+    </select>
+
+    <button type="submit">Salvar</button>
+  </form>
+</section>
+
+<section class="card">
+  <h2>📋 Transações</h2>
+  <ul id="lista-transacoes"></ul>
+</section>
+
+<section class="card">
+  <h2>📌 Nova Dívida</h2>
+
+  <form onsubmit="
+    event.preventDefault();
+    adicionarDivida(nome.value, valor.value, usuario.value, vencimento.value);
+    this.reset();
+  ">
+    <input type="text" name="nome" placeholder="Nome da dívida" required />
+    <input type="number" name="valor" step="0.01" placeholder="Valor (R$)" required />
+
+    <input type="date" name="vencimento" required />
+
+    <select name="usuario" required>
+      <option value="">Usuário</option>
+      <option value="gabriel">Gabriel</option>
+      <option value="ana">Ana Paula</option>
+    </select>
+
+    <button type="submit">Adicionar Dívida</button>
+  </form>
+</section>
+
+<section class="card">
+  <h2>🗓 Calendário de Dívidas</h2>
+  <ul id="lista-dividas"></ul>
+</section>
+
+<script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

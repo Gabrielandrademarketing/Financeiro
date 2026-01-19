@@ -1,0 +1,151 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  color: #333;
+  padding: 20px;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+header p {
+  color: #666;
+}
+
+/* SALDOS */
+.saldos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.saldo-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.saldo-box h3 {
+  margin-bottom: 10px;
+}
+
+.saldo-box span {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+}
+
+/* FORMS */
+form {
+  display: grid;
+  gap: 10px;
+}
+
+input,
+select,
+button {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+button {
+  background: #2e86de;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #1b4f72;
+}
+
+/* LISTAS */
+ul {
+  list-style: none;
+}
+
+li {
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: inset 0 0 0 1px #eee;
+}
+
+/* VALORES */
+.entrada {
+  color: #1e8449;
+  font-weight: bold;
+}
+
+.saida {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+/* BOTÕES DENTRO DA LISTA */
+li button {
+  margin-top: 8px;
+  margin-right: 5px;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+}
+
+li button:first-of-type {
+  background: #27ae60;
+}
+
+li button:first-of-type:hover {
+  background: #1e8449;
+}
+
+li button:last-of-type {
+  background: #c0392b;
+}
+
+li button:last-of-type:hover {
+  background: #922b21;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+}
